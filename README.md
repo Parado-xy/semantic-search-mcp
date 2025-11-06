@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides AI agents with powerful codebase search capabilities using the [Seroost](https://github.com/Parado-xy/seroost) semantic search engine.
 
+<a href="https://glama.ai/mcp/servers/@Parado-xy/semantic-search-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@Parado-xy/semantic-search-mcp/badge" alt="Seroost Search Server MCP server" />
+</a>
+
 ## Features
 
 - **Semantic Code Search**: Find functions, classes, and code patterns using natural language queries
